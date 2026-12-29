@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donor Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="drop">♥</span> Blood Donor Life</div>
+    <nav><a href="#home">Home</a><a href="#register">Become a Donor</a><a href="#find">Find Donors</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">GIVE BLOOD · SAVE LIVES</p>
+        <h1>Your one donation<br><span>can save lives.</span></h1>
+        <p class="intro">Connect with voluntary blood donors and people who need help. Register as a donor or search the donor list.</p>
+        <a class="primary-btn" href="#register">Become a donor</a>
+      </div>
+      <div class="hero-card">
+        <div class="heart">♥</div>
+        <h2>Be someone's<br>reason to smile.</h2>
+        <p>Every drop counts.</p>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="donorCount">0</strong><span>Registered donors</span></div>
+      <div><strong>8</strong><span>Blood groups</span></div>
+      <div><strong>1</strong><span>Community</span></div>
+    </section>
+
+    <section class="section" id="register">
+      <div class="section-heading"><p class="eyebrow">JOIN THE COMMUNITY</p><h2>Donor registration</h2><p>Enter your details to be listed as a voluntary donor.</p></div>
+      <form id="donorForm" class="form-card">
+        <div class="field-grid">
+          <label>Full name<input name="name" type="text" placeholder="Enter your name" required></label>
+          <label>Phone number<input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number" required></label>
+          <label>Blood group<select name="bloodGroup" required><option value="">Select blood group</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></label>
+          <label>City / Location<input name="city" type="text" placeholder="Enter city" required></label>
+        </div>
+        <label class="check"><input type="checkbox" required> I agree to share these details with people searching for donors.</label>
+        <button class="primary-btn" type="submit">Register as donor</button>
+        <p class="message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section search-section" id="find">
+      <div class="section-heading"><p class="eyebrow">FIND HELP</p><h2>Find a blood donor</h2><p>Filter the locally saved donor list by blood group and city.</p></div>
+      <div class="search-bar">
+        <select id="groupFilter"><option value="">All blood groups</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select>
+        <input id="cityFilter" type="search" placeholder="Search by city">
+        <button id="searchBtn" class="primary-btn">Search</button>
+        <button id="clearBtn" class="secondary-btn">Clear</button>
+      </div>
+      <div id="donorList" class="donor-grid"></div>
+      <p class="privacy-note">Demo project: donor details are stored only in this browser using localStorage. They are not uploaded to a server.</p>
+    </section>
+  </main>
+
+  <footer><p>♥ Blood Donor Life</p><small>Donate blood. Share hope. This website is an educational demo, not a medical service.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
